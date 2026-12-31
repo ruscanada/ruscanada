@@ -1,1 +1,1 @@
-remaking my readme when im not lazy
+remaking my readme + links when im not lazy
